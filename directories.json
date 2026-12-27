@@ -228,7 +228,7 @@
       ],
       "checked": "2026-10-05",
       "checkedBy": "form walked",
-      "note": "An open form with a 'Free Listing – $0 – Not Guaranteed' option next to a $15 priority review. No account needed.",
+      "note": "An open form with a 'Free Listing \u2013 $0 \u2013 Not Guaranteed' option next to a $15 priority review. No account needed.",
       "page": "https://launchgrill.com/directories/aitoolshunt"
     },
     {
@@ -1656,7 +1656,7 @@
       "account": "required",
       "captcha": "no",
       "badgeRequired": false,
-      "queue": "weekly queue, 70 slots; next free week shown was Mar 1 – Mar 7, 2027 (read 2026-10-21)",
+      "queue": "weekly queue, 70 slots; next free week shown was Mar 1 \u2013 Mar 7, 2027 (read 2026-10-21)",
       "fit": [
         "any"
       ],
@@ -2129,7 +2129,7 @@
       "name": "MarketingDB",
       "home": "https://marketingdb.live/",
       "submit": "https://marketingdb.live/submit",
-      "free": "Free listing ($0), live after admin review 'usually 2–3 days'; the backlink is dofollow only 'while the badge stays on your site'. Premium $19 one-time (dofollow, no badge), Premium+ $39 one-time; review post $99, sidebar slot $39 per 31 days.",
+      "free": "Free listing ($0), live after admin review 'usually 2\u20133 days'; the backlink is dofollow only 'while the badge stays on your site'. Premium $19 one-time (dofollow, no badge), Premium+ $39 one-time; review post $99, sidebar slot $39 per 31 days.",
       "link": "unknown",
       "account": "required",
       "captcha": "no",
@@ -2187,7 +2187,7 @@
       "name": "Most Popular AI Tools",
       "home": "https://mostpopularaitools.com/",
       "submit": "https://mostpopularaitools.com/launch",
-      "free": "Free launch ('Launch your product — free') with an account; every listing is reviewed by an editor before its launch day. Paid placements are mentioned as labelled sponsored; no price seen.",
+      "free": "Free launch ('Launch your product \u2014 free') with an account; every listing is reviewed by an editor before its launch day. Paid placements are mentioned as labelled sponsored; no price seen.",
       "link": "unknown",
       "account": "required",
       "captcha": "unknown",
@@ -2263,7 +2263,7 @@
       "name": "neeed.directory",
       "home": "https://neeed.directory/",
       "submit": "https://neeed.directory/submit",
-      "free": "Free listing, live at once after an automatic check; the final submit is \\\"I'll add the badge – Submit\\\", and the link is nofollow until their badge is verified on your site. Premium is $19 one-time (permanent dofollow, no badge); homepage ad placements $29 and $49 one-time for 30 days.",
+      "free": "Free listing, live at once after an automatic check; the final submit is \\\"I'll add the badge \u2013 Submit\\\", and the link is nofollow until their badge is verified on your site. Premium is $19 one-time (permanent dofollow, no badge); homepage ad placements $29 and $49 one-time for 30 days.",
       "link": "nofollow",
       "account": "required",
       "captcha": "no",
@@ -2397,7 +2397,7 @@
       "name": "Open Launch",
       "home": "https://openlaunch.ai/",
       "submit": "https://openlaunch.ai/sign-in?redirect=/projects/submit",
-      "free": "Free launch, no badge, 5 slots a day — but the free queue was full for six months (first open day 25 Mar 2027 when checked on 26 Sep 2026). Dofollow only if you finish top 3; $9 Premium gives it from day one.",
+      "free": "Free launch, no badge, 5 slots a day \u2014 but the free queue was full for six months (first open day 25 Mar 2027 when checked on 26 Sep 2026). Dofollow only if you finish top 3; $9 Premium gives it from day one.",
       "link": "paid-only",
       "account": "required",
       "captcha": "no",
@@ -2516,7 +2516,7 @@
       "account": "required",
       "captcha": "unknown",
       "badgeRequired": false,
-      "queue": "weekly: submissions open Mondays 00:00–23:59 UTC; voting runs the week",
+      "queue": "weekly: submissions open Mondays 00:00\u201323:59 UTC; voting runs the week",
       "fit": [
         "any"
       ],
@@ -2549,7 +2549,7 @@
       "name": "PitchWall",
       "home": "https://pitchwall.co/",
       "submit": "https://pitchwall.co/submit",
-      "free": "Free: a 1-day homepage slot after at least 30 days — the dofollow link, newsletter and tweet are paid-only ($49 Pro, $99 Premium).",
+      "free": "Free: a 1-day homepage slot after at least 30 days \u2014 the dofollow link, newsletter and tweet are paid-only ($49 Pro, $99 Premium).",
       "link": "paid-only",
       "account": "required",
       "captcha": "no",
@@ -3451,7 +3451,7 @@
       "name": "Startups.fm",
       "home": "https://startups.fm/",
       "submit": "https://startups.fm/submit",
-      "free": "No free route. 'Listings are paid — $49 one-off', for a human-reviewed listing and a stated 'DR 49+ dofollow backlink'.",
+      "free": "No free route. 'Listings are paid \u2014 $49 one-off', for a human-reviewed listing and a stated 'DR 49+ dofollow backlink'.",
       "link": "nofollow",
       "account": "none",
       "captcha": "no",
@@ -4213,7 +4213,7 @@
       "name": "Venture Radar",
       "home": "https://ventureradar.com/",
       "submit": "https://www.ventureradar.com/submitcompany?stage=0",
-      "free": "Free with a free VentureRadar account: the Normal route, reviewed within 21 days. Fast Track €68 (shown as a 50% lifetime discount) approves at once with a Premium Profile.",
+      "free": "Free with a free VentureRadar account: the Normal route, reviewed within 21 days. Fast Track \u20ac68 (shown as a 50% lifetime discount) approves at once with a Premium Profile.",
       "link": "unknown",
       "account": "required",
       "captcha": "no",
@@ -4224,7 +4224,7 @@
       ],
       "checked": "2026-10-01",
       "checkedBy": "form walked",
-      "note": "A company profile is free with a free account and is reviewed within 21 days. Fast Track with a Premium Profile, shown at €68, approves it at once.",
+      "note": "A company profile is free with a free account and is reviewed within 21 days. Fast Track with a Premium Profile, shown at \u20ac68, approves it at once.",
       "page": "https://launchgrill.com/directories/ventureradar"
     },
     {
@@ -4360,6 +4360,27 @@
       "checkedBy": "real browser submission",
       "note": "Free for AI tools that keep the Featured on Whatsthebigdata badge on their homepage or footer, requested by email and published within 2-3 business days. The web form is paid: Basic $599, Featured $799.",
       "page": "https://launchgrill.com/directories/whatsthebigdata"
+    },
+    {
+      "id": "rankinpublic",
+      "name": "RankInPublic",
+      "home": "https://rankinpublic.xyz/",
+      "submit": "https://rankinpublic.xyz/agents",
+      "free": "Free instant nofollow listing via keyless JSON API (POST /api/agent/submit); free permanent DR 55 dofollow via homepage badge or public social mention; optional $39 paid dofollow.",
+      "link": "dofollow",
+      "account": "none",
+      "captcha": "no",
+      "badgeRequired": false,
+      "queue": "instant",
+      "fit": [
+        "saas",
+        "ai",
+        "developer-tools",
+        "any"
+      ],
+      "checked": "2026-12-27",
+      "checkedBy": "llms.txt and API docs verified",
+      "note": "Public keyless Agent API at POST https://rankinpublic.xyz/api/agent/submit (no login, no API key, no CAPTCHA). Docs at https://rankinpublic.xyz/llms.txt and /openapi.json. Ahrefs DR 55."
     }
   ]
 }
